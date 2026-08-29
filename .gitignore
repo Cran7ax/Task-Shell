@@ -1,0 +1,19 @@
+# Google OAuth credentials and user tokens
+client_secret.json
+token.json
+*.token.json
+
+# Local virtual environments
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
